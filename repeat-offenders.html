@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repeat Offenders per Sport — Intramural Forfeits</title>
+
+  <!-- shared site styles -->
+  <link href="style.css" rel="stylesheet" />
+  <style>
+  /* FORCE the title text to be black */
+  h1, h2, h3,
+  .module h1, .module h2, .module h3 {
+    color: #000000 !important;
+  }
+
+  /* Darken description text */
+  .module p {
+    color: #333333 !important;
+  }
+</style>
+  <!-- D3 -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+
+  <!-- small tweaks so the chart matches the dark theme -->
+  <style>
+  /* Force all chart text to be solid black */
+  #chart text,
+  #chart .axis text,
+  #chart .tick text {
+    fill: #000000 !important;
+    font-family: Arial, sans-serif !important;
+    opacity: 1 !important;
+  }
+
+  /* Axis lines and ticks black */
+  #chart .axis path,
+  #chart .axis line {
+    stroke: #000000 !important;
+  }
+
+  /* Bars stay black */
+  #chart .bar {
+    fill: #000000 !important;
+    opacity: 1 !important;
+  }
+</style>
+
+</head>
+
+<header class="static-header">
+    <div class="brand">A Dive into the Forfeits of Northeastern Intramurals</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="sport.html">Sports</a>
+      <a href="location.html">Location</a>
+      <a href="date.html">Date</a>
+      <a href = "repeat-offenders.html">Repeat Offenders</a>
+      <a href="time.html">Time</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <main id="site-content">
+
+    <section class="module">
+      <h1 class="viz-title">Repeat Offenders by Sport</h1>
+        <style>
+
+        </style>
+      <p class="viz-description">
+        This chart shows which sports have teams that forfeit more than once.  
+        Bars represent the number of repeat-offender teams in each league.
+      </p>
+
+      <!-- Container with white background -->
+      <div id="chart-container">
+        <svg id="chart"></svg>
+      </div>
+
+    </section>
+    <section class="module">
+      <h3>Takeaway</h3>
+              <p>
+              The sports with the most repeat offenders are Badminton and 4v4 Volleyball,
+              with 16 repeat offenders. The sport with the fewest is Ice Hockey, at 1.
+            </p>
+
+            <p>
+              Most of the sports with more players required ended up with fewer repeat offenders,
+              whereas sports with fewer players required had more repeat offenders. Therefore,
+              it is possible that there are certain individuals to blame for the forfeit problem
+              in Northeastern intramurals, not necessarily an entire team.
+            </p>
+    </section>
+  </main>
+    <style>
+  /* Make the section title darker */
+  .module h1, .module h2, .module h3 {
+    color: #ffffff !important;   /* pure black */
+  }
+
+  /* Make the description text darker */
+  .module p {
+    color: #ffffff !important;   /* dark gray for readability */
+  }
+    </style>
+  <script src="repeat-offenders.js"></script>
+
+</body>
+</html>

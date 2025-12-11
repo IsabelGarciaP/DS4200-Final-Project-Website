@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Dive into the Forfeits of Northeastern Intramurals</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+        <header class="static-header">
+            <div class="brand"></div>
+            <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="sport.html">Sports</a>
+      <a href="location.html">Location</a>
+      <a href="date.html">Date</a>
+      <a href = "repeat-offenders.html">Repeat Offenders</a>
+      <a href="time.html">Time</a>
+      <a href="about.html">About Us</a>
+    </nav>
+        </header>
+        <div id="react-root"></div>
+
+    <main id="site-content">
+    
+  <!-- Hero / overview -->
+  <section class="module hero-module">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1>Forfeits in Northeastern Intramurals</h1>
+        <p class="lead">
+          This dashboard explores when, where, and in which sports forfeits are most likely to
+          happen in Northeastern University intramural leagues.
+        </p>
+        <ul class="hero-bullets">
+          <li><strong>By Sport:</strong> Which leagues struggle most with forfeits?</li>
+          <li><strong>By Location:</strong> Are some facilities more prone to no-shows?</li>
+          <li><strong>By Time &amp; Date:</strong> Do late games or certain weeks see more forfeits?</li>
+          <li><strong>Repeat Offenders:</strong> Are a few teams responsible for many missed games?</li>
+        </ul>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-label">Total Games</span>
+          <span class="metric-value">784</span>
+          <span class="metric-note">across all intramural leagues (up to November 20, 2025)</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Forfeited Games</span>
+          <span class="metric-value">241</span>
+          <span class="metric-note">includes confirmed and possible forfeits</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Forfeit Rate</span>
+          <span class="metric-value">30.7%</span>
+          <span class="metric-note">of scheduled games not played</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard grid -->
+  <section class="module">
+    <h2>Intramural Forfeit Dashboard</h2>
+    <p class="section-intro">
+      Use the views below to explore forfeits from different angles. Each card links to a full-screen,
+      interactive version of the visualization.
+    </p>
+
+    <div class="viz-grid">
+      <!-- Card 1: Sport -->
+      <article class="viz-card">
+        <header class="viz-card-header">
+          <h3>Forfeits by Sport</h3>
+          <p class="viz-tagline">Which intramural sports see the most no-shows?</p>
+        </header>
+        <a href="sport.html" class="viz-link" aria-label="Open full Forfeits by Sport visualization">
+            <img
+                src="https://public.tableau.com/static/images/NE/NEU_IM_Data/ForfeitStatusbySport/1.png"
+                alt="Preview of Forfeits by Sport visualization"
+                class="viz-thumbnail"
+                loading="lazy"
+            >
+        </a>
+
+        <p class="viz-caption">
+          Forfeits are concentrated in a few sports with smaller team sizes, while large-roster sports tend
+          to complete more games.
+        </p>
+      </article>
+
+      <!-- Card 2: Location -->
+      <article class="viz-card">
+        <header class="viz-card-header">
+          <h3>Forfeits by Location</h3>
+          <p class="viz-tagline">Are some facilities more prone to forfeits?</p>
+        </header>
+        <a href="location.html" class="viz-link" aria-label="Open full Forfeits by Location visualization">
+            <img
+                src="https://public.tableau.com/static/images/NE/NEU_IM_Data/Sheet2/1.png"
+                alt="Preview of Forfeits by Location visualization"
+                class="viz-thumbnail"
+                loading="lazy"
+            >
+        </a>
+
+        <p class="viz-caption">
+          Most forfeits occur at the busiest facilities, but a few locations stand out with especially high
+          forfeit counts.
+        </p>
+      </article>
+
+      <!-- Card 3: Date -->
+      <article class="viz-card">
+        <header class="viz-card-header">
+          <h3>Forfeits by Date</h3>
+          <p class="viz-tagline">When during the season do teams miss games?</p>
+        </header>
+        <a href="date.html" class="viz-link" aria-label="Open full Forfeits by Date visualization">
+            <img
+                src="https://public.tableau.com/static/images/NE/NEU_IM_Data/ForfeitsbyDate/1.png"
+                alt="Preview of Forfeits by Date visualization"
+                class="viz-thumbnail"
+                loading="lazy"
+            >
+        </a>
+
+        <p class="viz-caption">
+          Forfeits spike around busy academic periods, suggesting conflicts with exams, breaks, and travel.
+        </p>
+      </article>
+
+      <!-- Card 4: Time of Day -->
+      <article class="viz-card">
+        <header class="viz-card-header">
+          <h3>Time of Day &amp; Forfeits</h3>
+          <p class="viz-tagline">Do early or late games forfeit more often?</p>
+        </header>
+        <a href="time.html" class="viz-link" aria-label="Open full Time Category visualization">
+            <img
+                src="time_plot.png"
+                alt="Preview of Time of Day and Forfeits visualization"
+                class="viz-thumbnail"
+                loading="lazy"
+            >
+        </a>
+
+        <p class="viz-caption">
+          Late-night games have a slightly higher forfeit rate, hinting that fatigue and scheduling may
+          play a role.
+        </p>
+      </article>
+
+      <!-- Card 5: Repeat Offenders -->
+      <article class="viz-card">
+        <header class="viz-card-header">
+          <h3>Repeat Offenders by Sport (D3)</h3>
+          <p class="viz-tagline">Which sports have the most repeat offender teams?</p>
+        </header>
+        <a href="repeat-offenders.html" class="viz-link" aria-label="Open full Repeat Offenders visualization">
+            <img
+                src="repeat-offenders.png"
+                alt="Preview of Repeat Offenders by Sport visualization"
+                class="viz-thumbnail"
+                loading="lazy"
+            >
+        </a>
+
+        <p class="viz-caption">
+          A handful of sports see many teams forfeiting more than once, suggesting targeted policy changes
+          for those leagues.
+        </p>
+      </article>
+    </div>
+  </section>
+  <section class="module">
+  <h2>Conclusion & Next Steps</h2>
+
+  <p>
+    This analysis of Northeastern Intramural forfeits highlights how time of day,
+    location, sport type, and team behavior all contribute to forfeiting patterns.
+    Visualizing forfeits across these dimensions reveals where operational
+    improvements can be made and where participant communication can be strengthened.
+  </p>
+
+  <h3>Key Takeaways</h3>
+  <ul>
+    <li>Late-evening games tend to experience higher forfeit rates.</li>
+    <li>Certain sports consistently produce more repeat offenders than others.</li>
+    <li>Some locations are more prone to forfeits, often linked to sport-specific demand.</li>
+    <li>Overall forfeits cluster around predictable scheduling and participation patterns.</li>
+  </ul>
+
+  <h3>Next Steps</h3>
+  <ul>
+    <li>Collaborate with Intramural administrators to adjust late-game scheduling.</li>
+    <li>Implement targeted reminders or attendance incentives for high-risk sports.</li>
+    <li>Analyze team-level trends to identify additional behavioral patterns.</li>
+    <li>Collect more data next semester to measure whether interventions reduce forfeits.</li>
+  </ul>
+</section>
+
+</main>
+
+
+            </main>
+
+<!-- java script code-->>
+        <!-- React, ReactDOM and Babel (for in-browser JSX) -->
+        <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+        <script type="text/babel">
+            const { useState, useEffect } = React;
+
+            function Header({ onToggleMenu }) {
+                return (
+                    <header className="app-header">
+                        <div className="brand">Unemployment Viz</div>
+                        <nav className="nav-links" aria-label="Primary">
+                                        <a href="index.html">Home</a>
+                                        <a href="sport.html">Forfeits by Sport</a>
+                                        <a href="location.html">Forfeits by Location</a>
+                                        <a href="repeat-offenders.html">Repeat Offenders</a>
+                                        <a href="time.html">Time Factor</a>
+                                        <a href="about.html">About Us</a>
+                                    </nav>
+                        <button className="menu-toggle" onClick={onToggleMenu} aria-label="Open menu">☰</button>
+                    </header>
+                );
+            }
+
+            function ThemeControls({ theme, setTheme }) {
+                const [start, setStart] = useState(theme.start);
+                const [end, setEnd] = useState(theme.end);
+                const [scale, setScale] = useState(theme.scale);
+
+                useEffect(() => {
+                    setStart(theme.start);
+                    setEnd(theme.end);
+                    setScale(theme.scale);
+                }, [theme]);
+
+                function apply() {
+                    const next = { ...theme, start, end, scale };
+                    setTheme(next);
+                    localStorage.setItem('unemp_theme', JSON.stringify(next));
+                }
+
+                function reset() {
+                    const def = { start: '#091540', end: '#2b4b7c', text: '#e6f0ff', scale: 1 };
+                    setStart(def.start); setEnd(def.end); setScale(def.scale);
+                    setTheme(def);
+                    localStorage.setItem('unemp_theme', JSON.stringify(def));
+                }
+
+                return (
+                    <section className="theme-controls">
+                        <label>Gradient start <input type="color" value={start} onChange={e=>setStart(e.target.value)} /></label>
+                        <label>Gradient end <input type="color" value={end} onChange={e=>setEnd(e.target.value)} /></label>
+                        <label>Scale <input type="range" min="0.8" max="1.5" step="0.01" value={scale} onChange={e=>setScale(e.target.value)} /></label>
+                        <div className="theme-actions">
+                            <button onClick={apply}>Apply</button>
+                            <button onClick={reset}>Reset</button>
+                        </div>
+                    </section>
+                );
+            }
+
+            function Header({ onToggleMenu, isFixed, visible }) {
+                return (
+                    <header className={`app-header ${isFixed? 'fixed':''} ${!visible? 'hidden':''}`}>
+                        <div className="brand">Unemployment Viz</div>
+                        <nav className="nav-links" aria-label="Primary">
+                            <a href="index.html">Home</a>
+                            <a href="map.html">Map</a>
+                            <a href="scatter.html">Scatter</a>
+                            <a href="summary.html">Compare</a>
+                            <a href="histogram/index.html">Histogram</a>
+                            <a href="about.html">About</a>
+                        </nav>
+                        <button className="menu-toggle" onClick={onToggleMenu} aria-label="Open menu">☰</button>
+                    </header>
+                );
+            }
+
+
+            function App() {
+                const defaultTheme = { start: '#091540', end: '#2b4b7c', text: '#e6f0ff', scale: 1 };
+                const [theme, setTheme] = useState(() => {
+                    try {
+                        const raw = localStorage.getItem('unemp_theme');
+                        return raw ? JSON.parse(raw) : defaultTheme;
+                    } catch(e) { return defaultTheme; }
+                });
+                const [menuOpen, setMenuOpen] = useState(false);
+                const [headerVisible, setHeaderVisible] = useState(true);
+                const [headerFixed, setHeaderFixed] = useState(false);
+
+                useEffect(()=>{
+                    let lastY = window.scrollY;
+                    const onScroll = () => {
+                        const y = window.scrollY;
+                        // pin header after small scroll
+                        setHeaderFixed(y > 60);
+                        if (Math.abs(y - lastY) < 5) return; // ignore tiny moves
+                        if (y > lastY && y > 80) {
+                            // scrolling down -> hide
+                            setHeaderVisible(false);
+                        } else {
+                            // scrolling up -> show
+                            setHeaderVisible(true);
+                        }
+                        lastY = y;
+                    };
+                    window.addEventListener('scroll', onScroll, { passive: true });
+                    return ()=> window.removeEventListener('scroll', onScroll);
+                }, []);
+
+                useEffect(()=>{
+                    document.documentElement.style.setProperty('--primary-1', theme.start);
+                    document.documentElement.style.setProperty('--primary-2', theme.end);
+                    document.documentElement.style.setProperty('--text-color', theme.text || '#e6f0ff');
+                    document.documentElement.style.setProperty('--scale', theme.scale || 1);
+                }, [theme]);
+
+                // hide static fallback header (if present) once React mounts
+                useEffect(()=>{
+                    const el = document.querySelector('.static-header');
+                    if(el) el.style.display = 'none';
+                }, []);
+
+                return (
+                    <div>
+                        <Header onToggleMenu={()=>setMenuOpen(s=>!s)} isFixed={headerFixed} visible={headerVisible} />
+                        {menuOpen && (
+                            <div className="mobile-menu" onClick={()=>setMenuOpen(false)}>
+                                <nav>
+                                    <a href="index.html">Home</a>
+                                    <a href="map.html">Map</a>
+                                    <a href="scatter.html">Scatter</a>
+                                    <a href="summary.html">Compare</a>
+                                    <a href="histogram/index.html">Histogram</a>
+                                    <a href="about.html">About</a>
+                                </nav>
+                            </div>
+                        )}
+
+                        <div className="controls-wrap">
+                            <ThemeControls theme={theme} setTheme={setTheme} />
+                        </div>
+                    </div>
+                );
+            }
+
+            ReactDOM.createRoot(document.getElementById('react-root')).render(<App />);
+        </script>
+
+</body>
+</html>
